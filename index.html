@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redireccionando a WhatsApp...</title>
+  <script>
+    // Redirigir inmediatamente sin esperar a DOMContentLoaded
+    (function() {
+      // Número de WhatsApp
+      const phone = "59163674962";
+      
+      // Mensaje predeterminado
+      const message = encodeURIComponent("¡Hola! quiero mas informacion...");
+      
+      // Crear enlace final
+      const redirectUrl = `https://api.whatsapp.com/send?phone=${phone}&text=${message}`;
+      
+      // Redirigir inmediatamente
+      window.location.href = redirectUrl;
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirigiendo a WhatsApp...</p>
+  
+  <!-- Fallback por si JavaScript está deshabilitado -->
+  <noscript>
+    <p>JavaScript está deshabilitado. Por favor, 
+    <a href="https://api.whatsapp.com/send?phone=59175533790&text=¡Hola!%20quiero%20mas%20informacion%20sobre%20la%20UNION%20DE%20PAREJAS">
+      haz clic aquí para contactar por WhatsApp
+    </a>.</p>
+  </noscript>
+</body>
+</html>
